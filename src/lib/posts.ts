@@ -7,6 +7,7 @@ export interface Post {
   imageHint: string;
   linkUrl: string;
   isExternal: boolean;
+  isImageOnly?: boolean;
 }
 
 const mockPosts: Post[] = [
@@ -40,6 +41,17 @@ const mockPosts: Post[] = [
     linkUrl: '/post/typography',
     isExternal: false,
   },
+    {
+    slug: 'image-post-1',
+    headline: '',
+    excerpt: '',
+    content: '',
+    imageUrl: 'https://placehold.co/600x600.png',
+    imageHint: 'abstract texture',
+    linkUrl: '/post/image-post-1',
+    isExternal: false,
+    isImageOnly: true,
+  },
   {
     slug: 'guide-to-content-strategy',
     headline: 'Guide to content strategy',
@@ -49,6 +61,17 @@ const mockPosts: Post[] = [
     imageHint: 'content writing',
     linkUrl: '/post/guide-to-content-strategy',
     isExternal: false,
+  },
+    {
+    slug: 'image-post-2',
+    headline: '',
+    excerpt: '',
+    content: '',
+    imageUrl: 'https://placehold.co/600x600.png',
+    imageHint: 'architecture detail',
+    linkUrl: '/post/image-post-2',
+    isExternal: false,
+    isImageOnly: true,
   },
   {
     slug: 'my-twitter-profile',
@@ -150,6 +173,17 @@ const mockPosts: Post[] = [
     linkUrl: '/post/reading-list',
     isExternal: false,
   },
+    {
+    slug: 'image-post-3',
+    headline: '',
+    excerpt: '',
+    content: '',
+    imageUrl: 'https://placehold.co/600x600.png',
+    imageHint: 'nature landscape',
+    linkUrl: '/post/image-post-3',
+    isExternal: false,
+    isImageOnly: true,
+  },
   {
     slug: 'productivity-tools',
     headline: 'My Favorite Productivity Tools',
@@ -179,6 +213,17 @@ const mockPosts: Post[] = [
     imageHint: 'desk setup',
     linkUrl: '/post/workspace-setup',
     isExternal: false,
+  },
+  {
+    slug: 'image-post-4',
+    headline: '',
+    excerpt: '',
+    content: '',
+    imageUrl: 'https://placehold.co/600x600.png',
+    imageHint: 'city skyline',
+    linkUrl: '/post/image-post-4',
+    isExternal: false,
+    isImageOnly: true,
   },
 ];
 
