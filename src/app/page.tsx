@@ -7,7 +7,7 @@ export default async function Home() {
 
   return (
     <div className="min-h-screen flex flex-col">
-      <header className="text-center py-16 md:py-24 border-b border-foreground">
+      <header className="text-center py-16 md:py-24 border-b border-border">
         <h1 className="text-[28px] font-[800] tracking-wider uppercase">NREZA</h1>
         <nav className="mt-4 flex justify-center space-x-6">
           <Link href="/" className="text-sm font-medium hover:underline">
@@ -19,7 +19,7 @@ export default async function Home() {
         </nav>
       </header>
 
-      <section className="grid grid-cols-1 md:grid-cols-2 bg-foreground gap-px flex-grow">
+      <section className="grid grid-cols-1 md:grid-cols-2 bg-border gap-px flex-grow">
         {posts.map((post) => (
           <PostCard key={post.slug} post={post} />
         ))}
