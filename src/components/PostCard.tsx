@@ -12,11 +12,11 @@ export default function PostCard({ post }: PostCardProps) {
       href={post.linkUrl}
       target={post.isExternal ? '_blank' : '_self'}
       rel={post.isExternal ? 'noopener noreferrer' : ''}
-      className="group relative flex flex-col bg-background p-12 md:p-16 min-h-[400px]"
+      className="group relative flex flex-col justify-center items-center bg-background p-12 md:p-16 min-h-[480px]"
     >
-      <div className="flex-grow">
-        <h2 className="text-[22px] font-[500] font-headline mb-2">{post.headline}</h2>
-        <p className="text-[14px] font-[300] text-foreground/80">{post.excerpt}</p>
+      <div className="flex-grow flex flex-col justify-center text-center">
+        <h2 className="text-[28px] font-[800] font-headline mb-2">{post.headline}</h2>
+        <p className="text-[12px] font-[300] text-foreground/80 max-w-sm">{post.excerpt}</p>
       </div>
       {post.isExternal && (
         <ArrowUpRight className="absolute top-6 right-6 w-6 h-6 text-foreground/50 group-hover:text-foreground transition-colors" />
