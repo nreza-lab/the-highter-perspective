@@ -28,8 +28,8 @@ export default async function PostPage({ params }: PostPageProps) {
     <>
       <NavHeader />
       <article className="container mx-auto px-4 py-16 md:py-24 max-w-3xl">
-        <h1 className="text-[28px] font-[800] font-headline mb-4">{post.headline}</h1>
-        <p className="text-foreground/60 mb-8 text-[16px] font-[300]">{post.excerpt}</p>
+        <h1 className="text-4xl md:text-5xl font-extrabold font-headline mb-4">{post.headline}</h1>
+        <p className="text-foreground/60 mb-8 text-lg md:text-xl font-light">{post.excerpt}</p>
         <div className="w-full overflow-hidden mb-8">
             <Image
                 src={post.imageUrl}
@@ -40,7 +40,8 @@ export default async function PostPage({ params }: PostPageProps) {
                 {...(post.imageHint && { 'data-ai-hint': post.imageHint })}
             />
         </div>
-        <div className="max-w-none text-[16px] font-[300] text-foreground/90 space-y-6">
+        <div className="prose prose-lg max-w-none text-[16px] font-[300] text-foreground/90 space-y-6">
+            <h2>This is a sample H2 heading</h2>
             <p>{post.content}</p>
             <p>Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur sodales ligula in libero. Sed dignissim lacinia nunc. Curabitur tortor. Pellentesque nibh. Aenean quam. In scelerisque sem at dolor. Maecenas mattis. Sed convallis tristique sem. Proin ut ligula vel nunc egestas porttitor.</p>
         </div>
