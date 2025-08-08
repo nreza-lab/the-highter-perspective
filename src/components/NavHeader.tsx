@@ -3,10 +3,10 @@ import { Briefcase, User } from 'lucide-react';
 
 export default function NavHeader() {
   return (
-    <header className="py-4 px-6 md:px-8 border-b border-foreground">
+    <header className="py-4 px-6 md:px-8 border-b border-border">
       <div className="container mx-auto flex justify-between items-center">
         <Link href="/" className="text-[22px] font-[800] font-headline">
-          NREZA
+          DS
         </Link>
         <nav className="flex items-center space-x-6">
           <Link href="/" className="flex items-center gap-2 text-base font-medium hover:underline">
