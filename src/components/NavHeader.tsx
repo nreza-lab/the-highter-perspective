@@ -6,7 +6,7 @@ export default function NavHeader() {
     <header className="py-4 px-6 md:px-8 border-b border-gray-200">
       <div className="container mx-auto flex justify-between items-center">
         <Link href="/" className="text-[22px] font-[800] font-headline">
-          NREZA WEB-APP
+          THE HIGHER PERSPECTIVE
         </Link>
         <nav className="flex items-center space-x-6">
           <Link href="/about" className="flex items-center gap-2 text-base font-medium hover:underline">
