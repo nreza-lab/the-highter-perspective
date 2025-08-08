@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Briefcase, User } from 'lucide-react';
+import { User } from 'lucide-react';
 
 export default function NavHeader() {
   return (
@@ -9,10 +9,6 @@ export default function NavHeader() {
           NREZA WEB-APP
         </Link>
         <nav className="flex items-center space-x-6">
-          <Link href="/" className="flex items-center gap-2 text-base font-medium hover:underline">
-            <Briefcase className="w-4 h-4" />
-            <span>Work</span>
-          </Link>
           <Link href="/about" className="flex items-center gap-2 text-base font-medium hover:underline">
             <User className="w-4 h-4" />
             <span>About</span>
